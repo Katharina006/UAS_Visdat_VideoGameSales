@@ -1,0 +1,10 @@
+﻿no,masalah,jumlah,keputusan
+1,"Baris ganda (Nama, Platform, Tahun sama)",2 pasang,1 baris identik dihapus; 1 baris pecahan digabung ke baris utama
+2,Tahun di atas 2016 (2017 dan 2020),4 judul,Year dikosongkan
+3,Tahun lebih awal dari rilis konsolnya,4 judul,Year dikosongkan
+4,Year kosong pada data mentah,271 judul,Dibiarkan kosong; dikecualikan hanya dari Grafik 1
+5,Publisher kosong,58 judul,Diisi 'Unknown' (sudah ada 203 judul berlabel sama)
+6,Global_Sales ≠ jumlah 4 wilayah,"4.511 judul (4.501 berselisih 0,01; hanya 10 berselisih 0,02)",Tidak diubah; selisih akibat pembulatan 2 desimal
+7,"Penjualan < 10 ribu copy tercatat 0,00",63.0% judul bernilai 0 di Jepang,Tidak diubah; dicatat sebagai keterbatasan
+8,"Deskripsi Kaggle: '>100 ribu copy', tetapi ada judul < 0,1 juta",5779 judul (34.8%),"Tidak diubah; deskripsi sumber tidak sesuai isi, dicatat sebagai keterbatasan"
+9,"Rank tidak berurutan (maks 16.600, baris 16.598)",2 nomor hilang,Tidak diubah; 2 baris dibuang pengunggah sejak awal

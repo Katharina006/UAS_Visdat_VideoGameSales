@@ -1,0 +1,10 @@
+﻿no,langkah,alasan,baris_sebelum,baris_sesudah,baris_terhapus,sel_diubah
+1,Gabungkan Madden NFL 13 (PS3) Rank 16130 ke Rank 604,"Entri ganda; penjualan 0,01 juta (EU) dijumlahkan agar total tidak hilang",16598,16597,1,2
+2,Hapus Wii de Asobu: Metroid Prime Rank 15002,Identik dengan Rank 15000 (entri ganda),16597,16596,1,0
+3,Kosongkan Year > 2016,Di luar periode pengambilan data (2016); tahun tidak valid,16596,16596,0,4
+4,Kosongkan Year yang lebih awal dari tahun rilis konsol,Mustahil secara fakta (mis. game DS bertahun 1985); tidak diisi tebakan,16596,16596,0,4
+5,Ubah Year dari desimal (2006.0) ke bilangan bulat Int64,"Tahun adalah data waktu diskret, bukan pecahan",16596,16596,0,0
+6,Biarkan Year kosong (tidak diisi),278 judul tanpa tahun; hanya dikecualikan dari grafik deret waktu,16596,16596,0,0
+7,Isi Publisher kosong dengan 'Unknown',Disamakan dengan label 'Unknown' yang sudah ada di data; kolom tidak dipakai grafik wajib,16596,16596,0,58
+8,"Biarkan selisih Global_Sales vs jumlah wilayah (≤ 0,02)","Akibat pembulatan sumber (4.511 judul, maks. 0,02 juta); tidak memengaruhi grafik",16596,16596,0,0
+9,"Tambah kolom Genre_ID, Platform_Nama, Produsen",Label bahasa Indonesia & nama lengkap konsol untuk pembaca awam,16596,16596,0,0
