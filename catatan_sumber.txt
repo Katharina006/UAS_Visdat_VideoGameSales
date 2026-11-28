@@ -1,0 +1,41 @@
+CATATAN SUMBER DATA
+UAS Visualisasi dan Interpretasi Data – Video Game Sales
+
+Rujukan APA
+  Smith, G. (2016). Video game sales [Data set]. Kaggle.
+      https://www.kaggle.com/datasets/gregorut/videogamesales
+
+Rincian
+  Judul            : Video Game Sales ("Analyze sales data from more than 16,500 games")
+  Pemilik          : GregorySmith (akun Kaggle: gregorut)
+  Tahun            : 2016 (halaman Kaggle: "Updated 10 years ago")
+  Sumber asli      : VGChartz (http://www.vgchartz.com/), hasil web scraping
+  Skrip penelusur  : https://github.com/GregorUT/vgchartzScrape (BeautifulSoup, Python)
+  Lisensi          : Tidak dicantumkan (tertulis "Unknown" di halaman Kaggle)
+                     -> dipakai hanya untuk keperluan pendidikan nonkomersial
+  Salinan arsip    : Kaggle. (2022). Video games sales [Data set]. Zenodo.
+                     https://zenodo.org/records/5898311
+  Tanggal akses    : 25 November 2026
+  Bukti akses      : data_mentah/bukti_halaman_kaggle_25nov2026.png
+
+Berkas
+  data_mentah/vgsales.csv
+  Ukuran           : 1,36 MB · 16.598 baris · 11 kolom
+  SHA-256          : e2076095ffcae2a92dbc6de6ecbd54455ee034bb38da550b2dc385e9265d4ebe
+                     (lihat data_mentah/vgsales.csv.sha256; periksa dengan
+                      `sha256sum -c vgsales.csv.sha256` dari folder data_mentah)
+
+Catatan dari halaman dataset
+  - Deskripsi: daftar gim dengan penjualan > 100.000 kopi. Pemeriksaan menunjukkan
+    5.779 judul (34,8%) bernilai < 0,1 juta, jadi deskripsi ini tidak sesuai isi.
+  - "There are 16,598 records. 2 records were dropped due to incomplete information."
+    (menjelaskan mengapa Rank maksimum 16.600)
+  - Satuan kolom penjualan: juta kopi (millions).
+
+Sumber contoh studi pembanding (diakses 25 November 2026)
+  Brick, X., Ford, E., & Hill, S. (2022). Video games: An analysis of sales, platform,
+      and genre [Proyek mata kuliah]. Carnegie Mellon University.
+      https://www.stat.cmu.edu/capstoneresearch/spring2022/315files_s22/team20.html
+  Chen, A., Li, S., Sharma, A., & Tsai, J. (2022). Video games sales and ratings
+      [Proyek mata kuliah]. Carnegie Mellon University.
+      https://stat.cmu.edu/capstoneresearch/spring2022/315files_s22/team22.html
